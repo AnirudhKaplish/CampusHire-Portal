@@ -1,3 +1,4 @@
+console.log("Regression test check: student.route.js loaded");
 const express = require('express');
 
 // router after /student/
