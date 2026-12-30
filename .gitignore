@@ -1,10 +1,13 @@
 # --- BACKEND ---
 backend/node_modules/
-backend/*.env
+backend/.env
+backend/**/*.env
 backend/Extra/
 
 # --- FRONTEND ---
 frontend/node_modules/
+frontend/.env
+frontend/**/*.env
 frontend/build/
 
 # --- LOGS & TEMP FILES ---
