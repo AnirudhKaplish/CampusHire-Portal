@@ -81,7 +81,7 @@ frontend/build/
 ### 🔹 1. Clone the Repository
 
 ```bash
-git clone [https://github.com/AnirudhKaplish/CampusHire-Portal.git](https://github.com/AnirudhKaplish/CampusHire-Portal.git)
+git clone https://github.com/AnirudhKaplish/CampusHire-Portal.git
 cd CampusHire-Portal
 ````
 
@@ -94,17 +94,17 @@ npm start
 ```
 
 **Environment Variables:**
-Create a `.env` file inside the `backend` folder with your credentials:
+Copy `backend/.env.example` to `backend/.env` and fill in your credentials:
 
 ```
-PORT=5000
+PORT=4518
 MONGO_URI=your_mongo_uri
 JWT_SECRET=your_secret_key
 CLOUDINARY_CLOUD_NAME=your_cloud_name
 CLOUDINARY_API_KEY=your_api_key
 CLOUDINARY_API_SECRET=your_api_secret
-EMAIL_USER=your_email
-EMAIL_PASS=your_email_password
+SMTP_USER=your_email
+SMTP_PASS=your_email_password
 ```
 
 ### 🔹 3. Setup Frontend
@@ -115,7 +115,7 @@ npm install
 npm run dev
 ```
 
-Frontend runs on `http://localhost:5173` by default.
+Frontend runs on `http://localhost:5173` by default. It calls the backend at `http://localhost:4518`; set `VITE_BACKEND_URL` in `frontend/.env` to use another address (see `frontend/.env.example`).
 
 -----
 
@@ -154,7 +154,7 @@ git add .
 git commit -m "Initial commit for CampusHire Portal"
 
 # Step 4: Add remote repo
-git remote add origin [https://github.com/AnirudhKaplish/CampusHire-Portal.git](https://github.com/AnirudhKaplish/CampusHire-Portal.git)
+git remote add origin https://github.com/AnirudhKaplish/CampusHire-Portal.git
 
 # Step 5: Push to GitHub
 git branch -M main
@@ -176,8 +176,8 @@ git push -u origin main
 **Anirudh Kaplish**
 💼 Full-Stack Developer | UI/UX Designer | Innovator
 
-  * [GitHub](https://www.google.com/search?q=https://github.com/AnirudhKaplish)
-  * [LinkedIn](https://www.google.com/search?q=https://linkedin.com/in/AnirudhKaplish)
+  * [GitHub](https://github.com/AnirudhKaplish)
+  * [LinkedIn](https://www.linkedin.com/in/anirudhkaplish/)
 
 -----
 
